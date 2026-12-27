@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Groundnut (Peanut) botanical illustration">
+  <defs>
+    <linearGradient id="bg-groundnut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcf7e6"/>
+      <stop offset="100%" stop-color="#f0e2b5"/>
+    </linearGradient>
+    <radialGradient id="sun-groundnut" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7d26a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f7d26a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="soil-groundnut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c6244"/>
+      <stop offset="100%" stop-color="#3a2b1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-groundnut)"/>
+  <circle cx="485" cy="120" r="115" fill="url(#sun-groundnut)"/>
+  <circle cx="485" cy="120" r="46" fill="#f7d26a" opacity="0.55"/>
+  <!-- Soft agro-horizon contours -->
+  <path d="M0 325 Q160 275 340 320 T640 300 L640 480 L0 480 Z" fill="#b8a85a" opacity="0.38"/>
+  <path d="M0 360 Q210 315 410 358 T640 338 L640 480 L0 480 Z" fill="#7a8a3e" opacity="0.34"/>
+  <path d="M0 398 Q190 382 360 400 T640 390 L640 480 L0 480 Z" fill="url(#soil-groundnut)" opacity="0.88"/>
+  <!-- Subtle furrow lines -->
+  <path d="M-10 422 Q190 408 380 425 T650 416" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+  <path d="M-10 448 Q190 434 380 451 T650 442" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" fill="none"/>
+  <!-- Subtle botanical ring framing -->
+  <circle cx="320" cy="235" r="158" fill="#ffffff" opacity="0.26"/>
+  <circle cx="320" cy="235" r="158" fill="none" stroke="#7a8a3e" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <!-- Crop Artwork -->
+  
+    <!-- Green leafy groundnut foliage behind -->
+    <g fill="#538642" stroke="#365c29" stroke-width="1.5">
+      <ellipse cx="230" cy="235" rx="34" ry="20" transform="rotate(-30 230 235)"/>
+      <ellipse cx="275" cy="198" rx="32" ry="18" transform="rotate(-62 275 198)"/>
+      <ellipse cx="365" cy="200" rx="32" ry="18" transform="rotate(62 365 200)"/>
+      <ellipse cx="410" cy="238" rx="34" ry="20" transform="rotate(30 410 238)"/>
+      <ellipse cx="320" cy="182" rx="28" ry="16" transform="rotate(0 320 182)"/>
+    </g>
+    <path d="M320 278 L320 198 M320 262 L245 240 M320 262 L395 240" stroke="#477437" stroke-width="4" stroke-linecap="round"/>
+    <!-- Textured Groundnut Pods resting on earth -->
+    
+      <g transform="translate(238 342) rotate(-18) scale(1)">
+        <path d="M-54 0 C-56 -24 -24 -26 -8 -14 C4 -10 12 -14 26 -22 C54 -26 62 0 46 18 C34 26 14 22 0 12 C-14 24 -48 26 -54 0 Z" fill="#d9b27c" stroke="#8a6131" stroke-width="2.2"/>
+        <path d="M-40 -6 L36 -6 M-38 6 L34 6 M-22 -18 L-22 18 M20 -18 L20 18" stroke="#a67c46" stroke-width="1.2" opacity="0.55"/>
+      </g>
+    
+      <g transform="translate(340 356) rotate(12) scale(1.08)">
+        <path d="M-54 0 C-56 -24 -24 -26 -8 -14 C4 -10 12 -14 26 -22 C54 -26 62 0 46 18 C34 26 14 22 0 12 C-14 24 -48 26 -54 0 Z" fill="#d9b27c" stroke="#8a6131" stroke-width="2.2"/>
+        <path d="M-40 -6 L36 -6 M-38 6 L34 6 M-22 -18 L-22 18 M20 -18 L20 18" stroke="#a67c46" stroke-width="1.2" opacity="0.55"/>
+      </g>
+    
+      <g transform="translate(416 326) rotate(-35) scale(0.9)">
+        <path d="M-54 0 C-56 -24 -24 -26 -8 -14 C4 -10 12 -14 26 -22 C54 -26 62 0 46 18 C34 26 14 22 0 12 C-14 24 -48 26 -54 0 Z" fill="#d9b27c" stroke="#8a6131" stroke-width="2.2"/>
+        <path d="M-40 -6 L36 -6 M-38 6 L34 6 M-22 -18 L-22 18 M20 -18 L20 18" stroke="#a67c46" stroke-width="1.2" opacity="0.55"/>
+      </g>
+    
+    <!-- Two shelled red-skin kernels -->
+    <ellipse cx="290" cy="396" rx="18" ry="12" fill="#b85b42" stroke="#732e1e" stroke-width="1.5" transform="rotate(-12 290 396)"/>
+    <ellipse cx="326" cy="402" rx="17" ry="11.5" fill="#c7694e" stroke="#732e1e" stroke-width="1.5" transform="rotate(18 326 402)"/>
+  
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Potato botanical illustration">
+  <defs>
+    <linearGradient id="bg-potato" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9f4ed"/>
+      <stop offset="100%" stop-color="#ecdcd0"/>
+    </linearGradient>
+    <radialGradient id="sun-potato" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6d491" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f6d491" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="soil-potato" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6f4e37"/>
+      <stop offset="100%" stop-color="#3a2b1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-potato)"/>
+  <circle cx="485" cy="120" r="115" fill="url(#sun-potato)"/>
+  <circle cx="485" cy="120" r="46" fill="#f6d491" opacity="0.55"/>
+  <!-- Soft agro-horizon contours -->
+  <path d="M0 325 Q160 275 340 320 T640 300 L640 480 L0 480 Z" fill="#b28e72" opacity="0.38"/>
+  <path d="M0 360 Q210 315 410 358 T640 338 L640 480 L0 480 Z" fill="#6d8a55" opacity="0.34"/>
+  <path d="M0 398 Q190 382 360 400 T640 390 L640 480 L0 480 Z" fill="url(#soil-potato)" opacity="0.88"/>
+  <!-- Subtle furrow lines -->
+  <path d="M-10 422 Q190 408 380 425 T650 416" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+  <path d="M-10 448 Q190 434 380 451 T650 442" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" fill="none"/>
+  <!-- Subtle botanical ring framing -->
+  <circle cx="320" cy="235" r="158" fill="#ffffff" opacity="0.26"/>
+  <circle cx="320" cy="235" r="158" fill="none" stroke="#6d8a55" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <!-- Crop Artwork -->
+  
+    <!-- Green potato haulm behind -->
+    <g fill="#51843d" stroke="#345b26" stroke-width="1.4">
+      <path d="M320 285 L320 175" stroke="#457433" stroke-width="6"/>
+      <ellipse cx="268" cy="215" rx="34" ry="20" transform="rotate(-24 268 215)"/>
+      <ellipse cx="372" cy="212" rx="34" ry="20" transform="rotate(24 372 212)"/>
+      <ellipse cx="288" cy="176" rx="28" ry="17" transform="rotate(-48 288 176)"/>
+      <ellipse cx="352" cy="176" rx="28" ry="17" transform="rotate(48 352 176)"/>
+      <ellipse cx="320" cy="158" rx="24" ry="15"/>
+    </g>
+    <!-- Clustered golden-russet potato tubers -->
+    <g stroke="#7c562c" stroke-width="2.2">
+      <ellipse cx="242" cy="340" rx="64" ry="44" fill="#c79759" transform="rotate(-14 242 340)"/>
+      <ellipse cx="394" cy="348" rx="60" ry="42" fill="#ba894d" transform="rotate(16 394 348)"/>
+      <ellipse cx="320" cy="366" rx="74" ry="50" fill="#d9ab6c"/>
+    </g>
+    <!-- Potato highlights & eyes -->
+    <ellipse cx="298" cy="342" rx="28" ry="10" fill="#ebd09e" opacity="0.45" transform="rotate(-12 298 342)"/>
+    <g fill="#6d4820" opacity="0.72">
+      <ellipse cx="292" cy="378" rx="5" ry="2.6"/>
+      <ellipse cx="348" cy="362" rx="5" ry="2.6"/>
+      <ellipse cx="326" cy="390" rx="4.5" ry="2.4"/>
+      <ellipse cx="222" cy="336" rx="4" ry="2.2"/>
+      <ellipse cx="412" cy="346" rx="4" ry="2.2"/>
+    </g>
+  
+</svg>

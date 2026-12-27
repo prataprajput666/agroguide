@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Bajra (Pearl Millet) botanical illustration">
+  <defs>
+    <linearGradient id="bg-bajra" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf4e8"/>
+      <stop offset="100%" stop-color="#ecdcc0"/>
+    </linearGradient>
+    <radialGradient id="sun-bajra" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f3ca78" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f3ca78" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="soil-bajra" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c5333"/>
+      <stop offset="100%" stop-color="#3a2b1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-bajra)"/>
+  <circle cx="485" cy="120" r="115" fill="url(#sun-bajra)"/>
+  <circle cx="485" cy="120" r="46" fill="#f3ca78" opacity="0.55"/>
+  <!-- Soft agro-horizon contours -->
+  <path d="M0 325 Q160 275 340 320 T640 300 L640 480 L0 480 Z" fill="#c4a472" opacity="0.38"/>
+  <path d="M0 360 Q210 315 410 358 T640 338 L640 480 L0 480 Z" fill="#9a7542" opacity="0.34"/>
+  <path d="M0 398 Q190 382 360 400 T640 390 L640 480 L0 480 Z" fill="url(#soil-bajra)" opacity="0.88"/>
+  <!-- Subtle furrow lines -->
+  <path d="M-10 422 Q190 408 380 425 T650 416" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+  <path d="M-10 448 Q190 434 380 451 T650 442" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" fill="none"/>
+  <!-- Subtle botanical ring framing -->
+  <circle cx="320" cy="235" r="158" fill="#ffffff" opacity="0.26"/>
+  <circle cx="320" cy="235" r="158" fill="none" stroke="#9a7542" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <!-- Crop Artwork -->
+  
+    <g stroke="#648640" stroke-linecap="round" fill="none">
+      <path d="M235 418 Q242 295 222 180" stroke-width="7"/>
+      <path d="M320 418 Q320 275 320 120" stroke-width="8.5"/>
+      <path d="M405 418 Q398 295 420 190" stroke-width="7"/>
+    </g>
+    <path d="M236 335 Q162 292 125 325 Q180 265 242 315 Z" fill="#638941"/>
+    <path d="M404 330 Q478 286 515 322 Q458 260 398 310 Z" fill="#587b39"/>
+    <!-- Tall Cylindrical Pearl Millet Spikes -->
+    
+      <g transform="rotate(-9 222 162)">
+        <rect x="209" y="87" width="26" height="150" rx="13" fill="#b39c62" stroke="#6f5c31" stroke-width="1.8"/>
+        <circle cx="214.7" cy="99.0" r="3.8" fill="#d8c58a"/><circle cx="222.0" cy="99.0" r="3.8" fill="#9c864e"/><circle cx="229.3" cy="99.0" r="3.8" fill="#d8c58a"/><circle cx="214.7" cy="108.7" r="3.8" fill="#9c864e"/><circle cx="222.0" cy="108.7" r="3.8" fill="#d8c58a"/><circle cx="229.3" cy="108.7" r="3.8" fill="#9c864e"/><circle cx="214.7" cy="118.4" r="3.8" fill="#d8c58a"/><circle cx="222.0" cy="118.4" r="3.8" fill="#9c864e"/><circle cx="229.3" cy="118.4" r="3.8" fill="#d8c58a"/><circle cx="214.7" cy="128.1" r="3.8" fill="#9c864e"/><circle cx="222.0" cy="128.1" r="3.8" fill="#d8c58a"/><circle cx="229.3" cy="128.1" r="3.8" fill="#9c864e"/><circle cx="214.7" cy="137.8" r="3.8" fill="#d8c58a"/><circle cx="222.0" cy="137.8" r="3.8" fill="#9c864e"/><circle cx="229.3" cy="137.8" r="3.8" fill="#d8c58a"/><circle cx="214.7" cy="147.5" r="3.8" fill="#9c864e"/><circle cx="222.0" cy="147.5" r="3.8" fill="#d8c58a"/><circle cx="229.3" cy="147.5" r="3.8" fill="#9c864e"/><circle cx="214.7" cy="157.2" r="3.8" fill="#d8c58a"/><circle cx="222.0" cy="157.2" r="3.8" fill="#9c864e"/><circle cx="229.3" cy="157.2" r="3.8" fill="#d8c58a"/><circle cx="214.7" cy="166.8" r="3.8" fill="#9c864e"/><circle cx="222.0" cy="166.8" r="3.8" fill="#d8c58a"/><circle cx="229.3" cy="166.8" r="3.8" fill="#9c864e"/><circle cx="214.7" cy="176.5" r="3.8" fill="#d8c58a"/><circle cx="222.0" cy="176.5" r="3.8" fill="#9c864e"/><circle cx="229.3" cy="176.5" r="3.8" fill="#d8c58a"/><circle cx="214.7" cy="186.2" r="3.8" fill="#9c864e"/><circle cx="222.0" cy="186.2" r="3.8" fill="#d8c58a"/><circle cx="229.3" cy="186.2" r="3.8" fill="#9c864e"/><circle cx="214.7" cy="195.9" r="3.8" fill="#d8c58a"/><circle cx="222.0" cy="195.9" r="3.8" fill="#9c864e"/><circle cx="229.3" cy="195.9" r="3.8" fill="#d8c58a"/><circle cx="214.7" cy="205.6" r="3.8" fill="#9c864e"/><circle cx="222.0" cy="205.6" r="3.8" fill="#d8c58a"/><circle cx="229.3" cy="205.6" r="3.8" fill="#9c864e"/><circle cx="214.7" cy="215.3" r="3.8" fill="#d8c58a"/><circle cx="222.0" cy="215.3" r="3.8" fill="#9c864e"/><circle cx="229.3" cy="215.3" r="3.8" fill="#d8c58a"/><circle cx="214.7" cy="225.0" r="3.8" fill="#9c864e"/><circle cx="222.0" cy="225.0" r="3.8" fill="#d8c58a"/><circle cx="229.3" cy="225.0" r="3.8" fill="#9c864e"/>
+      </g>
+    
+      <g transform="rotate(0 320 138)">
+        <rect x="304" y="45.5" width="32" height="185" rx="16" fill="#b39c62" stroke="#6f5c31" stroke-width="1.8"/>
+        <circle cx="311.0" cy="57.5" r="3.8" fill="#d8c58a"/><circle cx="320.0" cy="57.5" r="3.8" fill="#9c864e"/><circle cx="329.0" cy="57.5" r="3.8" fill="#d8c58a"/><circle cx="311.0" cy="69.9" r="3.8" fill="#9c864e"/><circle cx="320.0" cy="69.9" r="3.8" fill="#d8c58a"/><circle cx="329.0" cy="69.9" r="3.8" fill="#9c864e"/><circle cx="311.0" cy="82.3" r="3.8" fill="#d8c58a"/><circle cx="320.0" cy="82.3" r="3.8" fill="#9c864e"/><circle cx="329.0" cy="82.3" r="3.8" fill="#d8c58a"/><circle cx="311.0" cy="94.7" r="3.8" fill="#9c864e"/><circle cx="320.0" cy="94.7" r="3.8" fill="#d8c58a"/><circle cx="329.0" cy="94.7" r="3.8" fill="#9c864e"/><circle cx="311.0" cy="107.0" r="3.8" fill="#d8c58a"/><circle cx="320.0" cy="107.0" r="3.8" fill="#9c864e"/><circle cx="329.0" cy="107.0" r="3.8" fill="#d8c58a"/><circle cx="311.0" cy="119.4" r="3.8" fill="#9c864e"/><circle cx="320.0" cy="119.4" r="3.8" fill="#d8c58a"/><circle cx="329.0" cy="119.4" r="3.8" fill="#9c864e"/><circle cx="311.0" cy="131.8" r="3.8" fill="#d8c58a"/><circle cx="320.0" cy="131.8" r="3.8" fill="#9c864e"/><circle cx="329.0" cy="131.8" r="3.8" fill="#d8c58a"/><circle cx="311.0" cy="144.2" r="3.8" fill="#9c864e"/><circle cx="320.0" cy="144.2" r="3.8" fill="#d8c58a"/><circle cx="329.0" cy="144.2" r="3.8" fill="#9c864e"/><circle cx="311.0" cy="156.6" r="3.8" fill="#d8c58a"/><circle cx="320.0" cy="156.6" r="3.8" fill="#9c864e"/><circle cx="329.0" cy="156.6" r="3.8" fill="#d8c58a"/><circle cx="311.0" cy="169.0" r="3.8" fill="#9c864e"/><circle cx="320.0" cy="169.0" r="3.8" fill="#d8c58a"/><circle cx="329.0" cy="169.0" r="3.8" fill="#9c864e"/><circle cx="311.0" cy="181.3" r="3.8" fill="#d8c58a"/><circle cx="320.0" cy="181.3" r="3.8" fill="#9c864e"/><circle cx="329.0" cy="181.3" r="3.8" fill="#d8c58a"/><circle cx="311.0" cy="193.7" r="3.8" fill="#9c864e"/><circle cx="320.0" cy="193.7" r="3.8" fill="#d8c58a"/><circle cx="329.0" cy="193.7" r="3.8" fill="#9c864e"/><circle cx="311.0" cy="206.1" r="3.8" fill="#d8c58a"/><circle cx="320.0" cy="206.1" r="3.8" fill="#9c864e"/><circle cx="329.0" cy="206.1" r="3.8" fill="#d8c58a"/><circle cx="311.0" cy="218.5" r="3.8" fill="#9c864e"/><circle cx="320.0" cy="218.5" r="3.8" fill="#d8c58a"/><circle cx="329.0" cy="218.5" r="3.8" fill="#9c864e"/>
+      </g>
+    
+      <g transform="rotate(10 420 170)">
+        <rect x="407" y="97.5" width="26" height="145" rx="13" fill="#b39c62" stroke="#6f5c31" stroke-width="1.8"/>
+        <circle cx="412.7" cy="109.5" r="3.8" fill="#d8c58a"/><circle cx="420.0" cy="109.5" r="3.8" fill="#9c864e"/><circle cx="427.3" cy="109.5" r="3.8" fill="#d8c58a"/><circle cx="412.7" cy="118.8" r="3.8" fill="#9c864e"/><circle cx="420.0" cy="118.8" r="3.8" fill="#d8c58a"/><circle cx="427.3" cy="118.8" r="3.8" fill="#9c864e"/><circle cx="412.7" cy="128.1" r="3.8" fill="#d8c58a"/><circle cx="420.0" cy="128.1" r="3.8" fill="#9c864e"/><circle cx="427.3" cy="128.1" r="3.8" fill="#d8c58a"/><circle cx="412.7" cy="137.4" r="3.8" fill="#9c864e"/><circle cx="420.0" cy="137.4" r="3.8" fill="#d8c58a"/><circle cx="427.3" cy="137.4" r="3.8" fill="#9c864e"/><circle cx="412.7" cy="146.7" r="3.8" fill="#d8c58a"/><circle cx="420.0" cy="146.7" r="3.8" fill="#9c864e"/><circle cx="427.3" cy="146.7" r="3.8" fill="#d8c58a"/><circle cx="412.7" cy="156.0" r="3.8" fill="#9c864e"/><circle cx="420.0" cy="156.0" r="3.8" fill="#d8c58a"/><circle cx="427.3" cy="156.0" r="3.8" fill="#9c864e"/><circle cx="412.7" cy="165.3" r="3.8" fill="#d8c58a"/><circle cx="420.0" cy="165.3" r="3.8" fill="#9c864e"/><circle cx="427.3" cy="165.3" r="3.8" fill="#d8c58a"/><circle cx="412.7" cy="174.7" r="3.8" fill="#9c864e"/><circle cx="420.0" cy="174.7" r="3.8" fill="#d8c58a"/><circle cx="427.3" cy="174.7" r="3.8" fill="#9c864e"/><circle cx="412.7" cy="184.0" r="3.8" fill="#d8c58a"/><circle cx="420.0" cy="184.0" r="3.8" fill="#9c864e"/><circle cx="427.3" cy="184.0" r="3.8" fill="#d8c58a"/><circle cx="412.7" cy="193.3" r="3.8" fill="#9c864e"/><circle cx="420.0" cy="193.3" r="3.8" fill="#d8c58a"/><circle cx="427.3" cy="193.3" r="3.8" fill="#9c864e"/><circle cx="412.7" cy="202.6" r="3.8" fill="#d8c58a"/><circle cx="420.0" cy="202.6" r="3.8" fill="#9c864e"/><circle cx="427.3" cy="202.6" r="3.8" fill="#d8c58a"/><circle cx="412.7" cy="211.9" r="3.8" fill="#9c864e"/><circle cx="420.0" cy="211.9" r="3.8" fill="#d8c58a"/><circle cx="427.3" cy="211.9" r="3.8" fill="#9c864e"/><circle cx="412.7" cy="221.2" r="3.8" fill="#d8c58a"/><circle cx="420.0" cy="221.2" r="3.8" fill="#9c864e"/><circle cx="427.3" cy="221.2" r="3.8" fill="#d8c58a"/><circle cx="412.7" cy="230.5" r="3.8" fill="#9c864e"/><circle cx="420.0" cy="230.5" r="3.8" fill="#d8c58a"/><circle cx="427.3" cy="230.5" r="3.8" fill="#9c864e"/>
+      </g>
+    
+  
+</svg>

@@ -1,0 +1,759 @@
+[
+  {
+    "id": "rice",
+    "name": "Rice",
+    "localName": "Paddy / Bhatta (ಭತ್ತ)",
+    "category": "Cereal",
+    "image": "/images/crops/rice.jpg",
+    "suitableSoils": [
+      "Alluvial",
+      "Clay",
+      "Loamy"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Zaid"
+    ],
+    "rainfallPreferences": [
+      "High",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 900,
+      "max": 1800
+    },
+    "waterRequirement": "High",
+    "waterRequirementMm": "900–1,250 mm (up to 1,500 mm with puddling)",
+    "durationDays": "110–150 days",
+    "karnatakaZones": "Coastal Zone, Hilly Zone (Malnad), Cauvery Basin (Mandya, Mysuru), Tungabhadra command area",
+    "description": "Rice (Oryza sativa) is a major staple cereal cultivated extensively across river basins, coastal plains, and irrigated command areas of India and Karnataka.",
+    "growingConsiderations": [
+      "Requires assured water supply or high monsoon rainfall; avoid fields prone to severe dry spells without canal or borewell irrigation.",
+      "Clayey, alluvial, or puddled loamy soils help retain standing water and reduce percolation losses.",
+      "Consider System of Rice Intensification (SRI) or Alternate Wetting and Drying (AWD) to improve water-use efficiency.",
+      "Monitor for blast, bacterial leaf blight, and stem borer, especially under humid Kharif conditions."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "TNAU Agritech Portal & ICAR-NRRI general crop water guidelines (900–1,250 mm; Kharif/irrigated summer)."
+  },
+  {
+    "id": "wheat",
+    "name": "Wheat",
+    "localName": "Godhi (ಗೋಧಿ)",
+    "category": "Cereal",
+    "image": "/images/crops/wheat.jpg",
+    "suitableSoils": [
+      "Alluvial",
+      "Black",
+      "Loamy",
+      "Clay"
+    ],
+    "suitableSeasons": [
+      "Rabi"
+    ],
+    "rainfallPreferences": [
+      "Low",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 150,
+      "max": 500
+    },
+    "waterRequirement": "Moderate",
+    "waterRequirementMm": "450–650 mm (via residual moisture + 3–6 irrigations)",
+    "durationDays": "105–130 days",
+    "karnatakaZones": "Northern Dry Zone & Transitional areas (Dharwad, Belagavi, Vijayapura, Bagalkote)",
+    "description": "Wheat (Triticum aestivum) is a premier Rabi cereal suited to cool winter growing conditions and soils with good moisture-holding capacity.",
+    "growingConsiderations": [
+      "Strictly a cool-season (Rabi) crop; warm Kharif or Zaid temperatures adversely affect tillering and grain filling.",
+      "Requires timely irrigation at critical stages such as Crown Root Initiation (CRI), flowering, and milk stage.",
+      "Deep black and alluvial loams store post-monsoon moisture well in Northern Karnataka.",
+      "Choose rust-tolerant varieties and avoid late sowing to prevent terminal heat stress."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-IIWBR & TNAU general crop water guidelines (Rabi; 450–650 mm)."
+  },
+  {
+    "id": "maize",
+    "name": "Maize",
+    "localName": "Mekke Jola (ಮೆಕ್ಕೆಜೋಳ)",
+    "category": "Cereal",
+    "image": "/images/crops/maize.jpg",
+    "suitableSoils": [
+      "Loamy",
+      "Alluvial",
+      "Red",
+      "Black"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Rabi",
+      "Zaid"
+    ],
+    "rainfallPreferences": [
+      "Moderate",
+      "Low",
+      "High"
+    ],
+    "rainfallRangeMm": {
+      "min": 500,
+      "max": 900
+    },
+    "waterRequirement": "Moderate",
+    "waterRequirementMm": "500–800 mm",
+    "durationDays": "90–120 days",
+    "karnatakaZones": "Central Dry Zone, Northern Transition Zone, Southern Transition Zone (Davanagere, Haveri, Belagavi, Hassan)",
+    "description": "Maize (Zea mays) is a versatile cereal and fodder crop widely cultivated in Karnataka across Kharif, Rabi, and irrigated summer windows.",
+    "growingConsiderations": [
+      "Requires well-drained fertile soils; sensitive to prolonged waterlogging during early growth stages.",
+      "Critical moisture stages include tasseling, silking, and grain filling—supplemental irrigation prevents sharp yield loss during dry spells.",
+      "Good option for diversification on red and medium black loams with balanced nitrogen management.",
+      "Scout early for fall armyworm and ensure proper drainage during heavy Kharif rains."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-IIMR & TNAU general guidelines (500–800 mm; well-drained loamy/red/alluvial soils)."
+  },
+  {
+    "id": "cotton",
+    "name": "Cotton",
+    "localName": "Hatti (ಹತ್ತಿ)",
+    "category": "Fiber",
+    "image": "/images/crops/cotton.jpg",
+    "suitableSoils": [
+      "Black",
+      "Alluvial",
+      "Loamy"
+    ],
+    "suitableSeasons": [
+      "Kharif"
+    ],
+    "rainfallPreferences": [
+      "Moderate",
+      "Low"
+    ],
+    "rainfallRangeMm": {
+      "min": 550,
+      "max": 1000
+    },
+    "waterRequirement": "Moderate",
+    "waterRequirementMm": "550–1,000 mm (up to 1,300 mm in long-duration irrigated tracts)",
+    "durationDays": "150–180 days",
+    "karnatakaZones": "Northern Dry Zone, North Eastern Dry Zone, Northern Transition Zone (Haveri, Raichur, Dharwad, Ballari, Kalaburagi)",
+    "description": "Cotton (Gossypium spp.) is a major commercial fiber crop famously adapted to moisture-retentive deep black soils (Vertisols) of Northern Karnataka.",
+    "growingConsiderations": [
+      "Deep black cotton soils retain moisture well, supporting steady boll development after the monsoon peaks.",
+      "Avoid waterlogged fields and excessive late-season rain that can stain open bolls or cause boll rot.",
+      "Adequate moisture during square formation, flowering, and boll development is essential.",
+      "Adopt Integrated Pest Management (IPM) for sucking pests and pink bollworm."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-CICR & TNAU general guidelines (deep black/alluvial soils; 550–1,300 mm range)."
+  },
+  {
+    "id": "sugarcane",
+    "name": "Sugarcane",
+    "localName": "Kabbu (ಕಬ್ಬು)",
+    "category": "Cash Crop",
+    "image": "/images/crops/sugarcane.jpg",
+    "suitableSoils": [
+      "Alluvial",
+      "Black",
+      "Loamy",
+      "Clay"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Rabi"
+    ],
+    "rainfallPreferences": [
+      "High",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 1000,
+      "max": 2000
+    },
+    "waterRequirement": "High",
+    "waterRequirementMm": "1,500–2,500 mm (12-month crop cycle)",
+    "durationDays": "300–365 days",
+    "karnatakaZones": "Belagavi, Bagalkote, Mandya, Mysuru, Vijayapura (major canal and assured-irrigation belts)",
+    "description": "Sugarcane (Saccharum officinarum) is a long-duration commercial crop grown under assured canal or borewell irrigation and fertile moisture-retentive soils.",
+    "growingConsiderations": [
+      "Very high year-round water demand; unsuitable for rainfed-only or low-water-availability farms.",
+      "Drip irrigation paired with trash mulching significantly reduces water consumption and weed pressure.",
+      "Thrives in deep, fertile alluvial, loamy, and well-drained black soils rich in organic matter.",
+      "Plan planting in alignment with local sugar factory crushing schedules and soil-test nutrient plans."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "TNAU Agritech Portal & ICAR-IISR guidelines (1,500–2,500 mm total annual water requirement)."
+  },
+  {
+    "id": "jowar",
+    "name": "Jowar",
+    "localName": "Sorghum / Jola (ಜೋಳ)",
+    "category": "Millet",
+    "image": "/images/crops/jowar.svg",
+    "suitableSoils": [
+      "Black",
+      "Red",
+      "Loamy",
+      "Clay"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Rabi"
+    ],
+    "rainfallPreferences": [
+      "Low",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 400,
+      "max": 750
+    },
+    "waterRequirement": "Low",
+    "waterRequirementMm": "350–550 mm",
+    "durationDays": "95–120 days",
+    "karnatakaZones": "Northern Karnataka (Vijayapura, Kalaburagi, Bagalkote, Gadag, Raichur) for Rabi Jowar; Central & Southern dry zones for Kharif",
+    "description": "Jowar / Sorghum (Sorghum bicolor) is a resilient dryland cereal and vital staple of Northern Karnataka, valued for both grain and cattle fodder.",
+    "growingConsiderations": [
+      "Rabi Jowar excels in deep black soils using conserved post-monsoon residual moisture.",
+      "Kharif Jowar suits well-drained red and mixed soils with moderate rainfall.",
+      "Strong drought tolerance makes it suitable when irrigation water availability is low.",
+      "Deep ploughing before monsoon onset and intercropping with pulses (e.g., chickpea or tur) improves resilience."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-IIMR, UAS Dharwad / UAS Bangalore & Vikaspedia dryland advisories."
+  },
+  {
+    "id": "bajra",
+    "name": "Bajra",
+    "localName": "Pearl Millet / Sajje (ಸಜ್ಜೆ)",
+    "category": "Millet",
+    "image": "/images/crops/bajra.svg",
+    "suitableSoils": [
+      "Sandy",
+      "Red",
+      "Loamy",
+      "Black"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Zaid"
+    ],
+    "rainfallPreferences": [
+      "Low",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 250,
+      "max": 600
+    },
+    "waterRequirement": "Low",
+    "waterRequirementMm": "250–450 mm",
+    "durationDays": "75–95 days",
+    "karnatakaZones": "Northern Dry Zone (Koppal, Bagalkote, Vijayapura, Ballari, Chitradurga)",
+    "description": "Bajra / Pearl Millet (Pennisetum glaucum) is one of the most drought-tolerant grain crops, ideal for light-textured soils and arid to semi-arid zones.",
+    "growingConsiderations": [
+      "Thrives on sandy, shallow red, and light loamy soils where moisture is limited.",
+      "Avoid waterlogged or excessively heavy poorly drained soils.",
+      "High heat tolerance allows cultivation in both dry Kharif and irrigated summer (Zaid) windows.",
+      "Thinning and timely weeding during the first 3–4 weeks help maximize scarce soil moisture."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-AICRP on Pearl Millet & Karnataka dry zone agronomic recommendations."
+  },
+  {
+    "id": "ragi",
+    "name": "Ragi",
+    "localName": "Finger Millet / ರಾಗಿ",
+    "category": "Millet",
+    "image": "/images/crops/ragi.jpg",
+    "suitableSoils": [
+      "Red",
+      "Loamy",
+      "Sandy",
+      "Laterite"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Zaid"
+    ],
+    "rainfallPreferences": [
+      "Moderate",
+      "Low"
+    ],
+    "rainfallRangeMm": {
+      "min": 450,
+      "max": 850
+    },
+    "waterRequirement": "Low",
+    "waterRequirementMm": "350–500 mm",
+    "durationDays": "95–120 days",
+    "karnatakaZones": "Southern & Eastern Dry Zones, Central Dry Zone (Bengaluru Rural, Ramanagara, Tumakuru, Kolar, Chikkaballapura, Mandya, Hassan)",
+    "description": "Ragi / Finger Millet (Eleusine coracana) is the iconic staple millet of Southern Karnataka, prized for its nutritional density, storage life, and resilience.",
+    "growingConsiderations": [
+      "Well-suited to red sandy loams and shallow to medium red soils typical of Southern Karnataka.",
+      "Primarily rainfed during Kharif; can also be grown in summer (Zaid) with limited protective irrigation.",
+      "Choose blast-resistant varieties recommended by UAS Bangalore (GKVK) for your specific zone.",
+      "Frequently intercropped with tur dal, field bean (avare), or mustard for soil health and farm stability."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "UAS Bangalore (GKVK) Package of Practices & ICAR-IIMR millet guidelines."
+  },
+  {
+    "id": "groundnut",
+    "name": "Groundnut",
+    "localName": "Peanut / Shenga (ಶೇಂಗಾ)",
+    "category": "Oilseed",
+    "image": "/images/crops/groundnut.svg",
+    "suitableSoils": [
+      "Red",
+      "Sandy",
+      "Loamy",
+      "Alluvial"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Rabi",
+      "Zaid"
+    ],
+    "rainfallPreferences": [
+      "Moderate",
+      "Low"
+    ],
+    "rainfallRangeMm": {
+      "min": 500,
+      "max": 750
+    },
+    "waterRequirement": "Moderate",
+    "waterRequirementMm": "500–700 mm",
+    "durationDays": "100–125 days",
+    "karnatakaZones": "Chitradurga, Tumakuru, Kolar, Gadag, Koppal, Ballari, Dharwad",
+    "description": "Groundnut (Arachis hypogaea) is an important edible oilseed and legume crop that fixes atmospheric nitrogen and thrives in light, friable soils.",
+    "growingConsiderations": [
+      "Well-drained sandy loams and red loamy soils allow pegs to penetrate smoothly and pods to develop cleanly.",
+      "Heavy sticky clay soils hinder pegging and make harvesting difficult.",
+      "Avoid waterlogging; provide light protective irrigation during flowering, pegging, and pod-formation stages.",
+      "Gypsum application at flowering supports healthy pod filling in calcium-deficient red soils."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "eAgri / TNAU & ICAR-DGR general guidelines (500–700 mm; light well-drained soils)."
+  },
+  {
+    "id": "soybean",
+    "name": "Soybean",
+    "localName": "Soyabean / ಸೋಯಾಬೀನ್",
+    "category": "Oilseed",
+    "image": "/images/crops/soybean.jpg",
+    "suitableSoils": [
+      "Black",
+      "Loamy",
+      "Clay",
+      "Alluvial"
+    ],
+    "suitableSeasons": [
+      "Kharif"
+    ],
+    "rainfallPreferences": [
+      "Moderate",
+      "High"
+    ],
+    "rainfallRangeMm": {
+      "min": 550,
+      "max": 950
+    },
+    "waterRequirement": "Moderate",
+    "waterRequirementMm": "450–700 mm",
+    "durationDays": "85–110 days",
+    "karnatakaZones": "Northern Transition Zone & North Eastern regions (Belagavi, Dharwad, Bidar, Haveri, Kalaburagi)",
+    "description": "Soybean (Glycine max) is a high-protein oilseed legume grown predominantly during the Kharif monsoon in well-drained medium-to-heavy soils.",
+    "growingConsiderations": [
+      "Strictly requires good surface drainage; waterlogging quickly triggers root rot and poor nodulation.",
+      "Seed inoculation with Rhizobium improves biological nitrogen fixation and reduces fertilizer demand.",
+      "Flowering and pod-filling stages are most sensitive to moisture stress.",
+      "Ideal as a rotational crop with Rabi wheat, jowar, or chickpea on black soils."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "TNAU Agritech Portal & ICAR-IISR guidelines (Kharif; 450–700 mm)."
+  },
+  {
+    "id": "tur-dal",
+    "name": "Tur Dal",
+    "localName": "Pigeonpea / Togari (ತೊಗರಿ)",
+    "category": "Pulse",
+    "image": "/images/crops/tur-dal.jpg",
+    "suitableSoils": [
+      "Black",
+      "Red",
+      "Loamy",
+      "Laterite"
+    ],
+    "suitableSeasons": [
+      "Kharif"
+    ],
+    "rainfallPreferences": [
+      "Low",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 450,
+      "max": 850
+    },
+    "waterRequirement": "Low",
+    "waterRequirementMm": "400–600 mm (deep taproot uses stored moisture)",
+    "durationDays": "150–180 days",
+    "karnatakaZones": "North Eastern Dry Zone (Kalaburagi — major pulse hub, Bidar, Yadgir, Raichur) and Southern dry red soil tracts",
+    "description": "Tur Dal / Pigeonpea (Cajanus cajan) is Karnataka’s flagship pulse crop, especially famous in Kalaburagi, prized for drought resilience and soil enrichment.",
+    "growingConsiderations": [
+      "Deep taproot system makes it well-adapted to dryland rainfed agriculture and low irrigation availability.",
+      "Highly sensitive to waterlogging—ensure well-drained soils and avoid low-lying flooded plots.",
+      "Often intercropped with ragi, jowar, soybean, or groundnut to optimize land and moisture.",
+      "Monitor flowering and podding stages for pod borer (Helicoverpa) using integrated pest control."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "UAS Bangalore / UAS Raichur & ICAR-IIPR pigeonpea guidelines."
+  },
+  {
+    "id": "green-gram",
+    "name": "Green Gram",
+    "localName": "Moong / Hesaru (ಹೆಸರು)",
+    "category": "Pulse",
+    "image": "/images/crops/green-gram.jpg",
+    "suitableSoils": [
+      "Loamy",
+      "Red",
+      "Sandy",
+      "Black"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Zaid",
+      "Rabi"
+    ],
+    "rainfallPreferences": [
+      "Low",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 300,
+      "max": 600
+    },
+    "waterRequirement": "Low",
+    "waterRequirementMm": "250–400 mm",
+    "durationDays": "60–75 days",
+    "karnatakaZones": "Gadag, Dharwad, Haveri, Bidar, Kalaburagi, Koppal, and rice-fallow coastal pockets",
+    "description": "Green Gram / Moong (Vigna radiata) is a fast-maturing, nitrogen-fixing pulse suitable for dryland cropping, intercropping, and short Zaid summer windows.",
+    "growingConsiderations": [
+      "Short 60–75 day duration helps fit cleanly between main crop cycles or utilize early monsoon showers.",
+      "Prefers well-drained loamy, red, or light black soils; sensitive to water stagnation and salinity.",
+      "In summer (Zaid), 2–3 protective irrigations at flowering and pod development support steady pod set.",
+      "Pick pods promptly when mature to reduce shattering and rain damage."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "eAgri / TNAU & ICAR-IIPR guidelines (250–400 mm; 60–75 days)."
+  },
+  {
+    "id": "black-gram",
+    "name": "Black Gram",
+    "localName": "Urad / Uddu (ಉದ್ದು)",
+    "category": "Pulse",
+    "image": "/images/crops/black-gram.jpg",
+    "suitableSoils": [
+      "Loamy",
+      "Black",
+      "Clay",
+      "Red"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Rabi",
+      "Zaid"
+    ],
+    "rainfallPreferences": [
+      "Low",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 350,
+      "max": 650
+    },
+    "waterRequirement": "Low",
+    "waterRequirementMm": "250–400 mm",
+    "durationDays": "65–80 days",
+    "karnatakaZones": "Bidar, Kalaburagi, Mysuru, Chamarajanagar, coastal rice-fallow belts",
+    "description": "Black Gram / Urad (Vigna mungo) is a hardy, short-duration pulse valued for culinary use, soil fertility improvement, and erosion-reducing ground cover.",
+    "growingConsiderations": [
+      "Adapts well to medium-to-heavy loams and black soils with good drainage.",
+      "Avoid waterlogging during seedling and flowering phases; moderate moisture suffices throughout.",
+      "Useful in crop rotations after cereals like rice or maize to replenish soil nitrogen.",
+      "Watch for yellow mosaic virus and powdery mildew; choose resistant local cultivars."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "eAgri / TNAU & ICAR-IIPR guidelines (250–400 mm; 65–80 days)."
+  },
+  {
+    "id": "chickpea",
+    "name": "Chickpea",
+    "localName": "Bengal Gram / Kadale (ಕಡಲೆ)",
+    "category": "Pulse",
+    "image": "/images/crops/chickpea.jpg",
+    "suitableSoils": [
+      "Black",
+      "Loamy",
+      "Clay",
+      "Alluvial"
+    ],
+    "suitableSeasons": [
+      "Rabi"
+    ],
+    "rainfallPreferences": [
+      "Low",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 150,
+      "max": 400
+    },
+    "waterRequirement": "Low",
+    "waterRequirementMm": "300–450 mm (largely from stored soil moisture)",
+    "durationDays": "90–110 days",
+    "karnatakaZones": "Northern Dry Zone (Vijayapura, Gadag, Dharwad, Bagalkote, Kalaburagi, Ballari)",
+    "description": "Chickpea / Bengal Gram (Cicer arietinum) is a flagship cool-season Rabi pulse in Northern Karnataka, cultivated mainly on residual moisture in black soils.",
+    "growingConsiderations": [
+      "Strictly a cool-weather (Rabi) crop; high humidity or excessive irrigation encourages vegetative growth and fungal wilt.",
+      "Deep black and clay-loam soils hold sufficient post-monsoon moisture to carry the crop with minimal irrigation.",
+      "One or two light irrigations at branching and pod development help when soil moisture is depleted.",
+      "Practise seed treatment with Trichoderma or recommended bio-agents to reduce Fusarium wilt risk."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-IIPR & Vikaspedia Rabi advisory for deep black soils (300–450 mm)."
+  },
+  {
+    "id": "sunflower",
+    "name": "Sunflower",
+    "localName": "Suryakanti (ಸೂರ್ಯಕಾಂತಿ)",
+    "category": "Oilseed",
+    "image": "/images/crops/sunflower.svg",
+    "suitableSoils": [
+      "Black",
+      "Red",
+      "Loamy",
+      "Alluvial"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Rabi",
+      "Zaid"
+    ],
+    "rainfallPreferences": [
+      "Low",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 400,
+      "max": 750
+    },
+    "waterRequirement": "Moderate",
+    "waterRequirementMm": "500–750 mm (higher in summer; drought-hardy)",
+    "durationDays": "85–105 days",
+    "karnatakaZones": "Vijayapura, Koppal, Raichur, Bagalkote, Chitradurga, Gadag, Ballari",
+    "description": "Sunflower (Helianthus annuus) is a photo-insensitive oilseed crop adaptable across seasons, known for deep rooting and strong oil-quality attributes.",
+    "growingConsiderations": [
+      "Deep-rooted crop that tolerates brief dry spells, though irrigation at bud initiation and flowering is vital for seed filling.",
+      "Prefers well-drained neutral soils; avoid strongly acidic or poorly drained fields.",
+      "Hand-pollination or conserving bee populations improves seed set in hybrid heads.",
+      "Rotate with legumes or cereals to limit downy mildew and head rot buildup."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-IIOR & TNAU general guidelines (600–1,000 mm full potential; moderate drought tolerance)."
+  },
+  {
+    "id": "mustard",
+    "name": "Mustard",
+    "localName": "Sasuve (ಸಾಸಿವೆ)",
+    "category": "Oilseed",
+    "image": "/images/crops/mustard.svg",
+    "suitableSoils": [
+      "Loamy",
+      "Alluvial",
+      "Clay",
+      "Black"
+    ],
+    "suitableSeasons": [
+      "Rabi"
+    ],
+    "rainfallPreferences": [
+      "Low",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 150,
+      "max": 400
+    },
+    "waterRequirement": "Low",
+    "waterRequirementMm": "350–500 mm",
+    "durationDays": "90–115 days",
+    "karnatakaZones": "Limited Rabi tracts and intercrop border/mixed cropping with Ragi & Wheat across interior districts",
+    "description": "Mustard (Brassica juncea) is a cool-season Rabi oilseed crop with modest water demand, suited to well-drained loams and medium-to-heavy soils.",
+    "growingConsiderations": [
+      "Performs best under cool, dry Rabi weather; sensitive to extreme heat during pod development.",
+      "Two to three critical irrigations (pre-flowering and pod filling) are typically sufficient when rainfall is low.",
+      "Avoid waterlogging; fine seedbed preparation helps ensure uniform germination of small seeds.",
+      "Monitor for aphids during cool cloudy spells and follow local agricultural extension advice."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-DRMR & TNAU general crop guidelines (Rabi; 350–500 mm)."
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "localName": "Alugadde (ಆಲೂಗಡ್ಡೆ)",
+    "category": "Vegetable",
+    "image": "/images/crops/potato.svg",
+    "suitableSoils": [
+      "Loamy",
+      "Sandy",
+      "Red",
+      "Alluvial"
+    ],
+    "suitableSeasons": [
+      "Rabi",
+      "Kharif"
+    ],
+    "rainfallPreferences": [
+      "Moderate",
+      "Low"
+    ],
+    "rainfallRangeMm": {
+      "min": 400,
+      "max": 750
+    },
+    "waterRequirement": "Moderate",
+    "waterRequirementMm": "500–700 mm (light, frequent irrigations)",
+    "durationDays": "80–105 days",
+    "karnatakaZones": "Hassan, Chikkaballapura, Kolar, Belagavi, Dharwad (cooler plateau & highland tracts)",
+    "description": "Potato (Solanum tuberosum) is a high-value tuber crop thriving in cool-to-moderate climates and loose, friable soils that allow clean tuber expansion.",
+    "growingConsiderations": [
+      "Loose, well-drained sandy loam or red loam soils rich in organic matter prevent misshapen tubers.",
+      "Heavy compact clay soils restrict tuber development and increase rot risk.",
+      "Requires consistent soil moisture without waterlogging, especially during tuberization.",
+      "Use certified disease-free seed tubers and monitor closely for late blight during humid weather."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-CPRI & TNAU horticultural water guidelines (500–700 mm)."
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "localName": "ಟೊಮ್ಯಾಟೋ",
+    "category": "Vegetable",
+    "image": "/images/crops/tomato.svg",
+    "suitableSoils": [
+      "Loamy",
+      "Red",
+      "Sandy",
+      "Alluvial"
+    ],
+    "suitableSeasons": [
+      "Kharif",
+      "Rabi",
+      "Zaid"
+    ],
+    "rainfallPreferences": [
+      "Moderate",
+      "Low"
+    ],
+    "rainfallRangeMm": {
+      "min": 400,
+      "max": 750
+    },
+    "waterRequirement": "Moderate",
+    "waterRequirementMm": "600–800 mm",
+    "durationDays": "100–130 days",
+    "karnatakaZones": "Kolar, Chikkaballapura, Bengaluru Rural, Mysuru, Hassan, Haveri, Belagavi",
+    "description": "Tomato (Solanum lycopersicum) is a widely grown commercial vegetable crop in Karnataka, known for year-round cultivation across dry-to-moderate irrigated zones.",
+    "growingConsiderations": [
+      "Prefers fertile, well-drained red loam or sandy loam soils with good organic matter content.",
+      "Uniform soil moisture via drip irrigation minimizes fruit cracking and blossom-end rot.",
+      "Heavy monsoon rains can raise leaf-blight and bacterial wilt risk—raised beds and staking improve airflow.",
+      "Check market linkages and local disease pressure before committing large acreage."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-IIHR (Bengaluru) & TNAU horticultural guidelines (600–800 mm)."
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "localName": "Eerulli (ಈರುಳ್ಳಿ)",
+    "category": "Vegetable",
+    "image": "/images/crops/onion.svg",
+    "suitableSoils": [
+      "Loamy",
+      "Black",
+      "Red",
+      "Sandy"
+    ],
+    "suitableSeasons": [
+      "Rabi",
+      "Kharif"
+    ],
+    "rainfallPreferences": [
+      "Low",
+      "Moderate"
+    ],
+    "rainfallRangeMm": {
+      "min": 350,
+      "max": 650
+    },
+    "waterRequirement": "Moderate",
+    "waterRequirementMm": "350–550 mm (shallow, frequent irrigation)",
+    "durationDays": "110–140 days",
+    "karnatakaZones": "Gadag, Dharwad, Vijayapura, Chitradurga, Bagalkote, Haveri, Chikkaballapura",
+    "description": "Onion (Allium cepa) is a major bulb vegetable crop in Karnataka, particularly suited to well-drained medium black, red, and sandy loam soils.",
+    "growingConsiderations": [
+      "Friable, well-drained soils encourage symmetrical bulbs; overly heavy clay restricts bulb sizing.",
+      "Shallow root system requires light, frequent irrigation until bulb maturity.",
+      "Withhold irrigation 10–15 days prior to harvest to improve curing and storage life.",
+      "Avoid high rainfall during late bulb maturity and harvest to prevent fungal rotting."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-DOGR & TNAU horticultural guidelines (350–550 mm)."
+  },
+  {
+    "id": "watermelon",
+    "name": "Watermelon",
+    "localName": "Kallangadi (ಕಲ್ಲಂಗಡಿ)",
+    "category": "Fruit / Cucurbit",
+    "image": "/images/crops/watermelon.svg",
+    "suitableSoils": [
+      "Sandy",
+      "Alluvial",
+      "Loamy",
+      "Red"
+    ],
+    "suitableSeasons": [
+      "Zaid"
+    ],
+    "rainfallPreferences": [
+      "Low"
+    ],
+    "rainfallRangeMm": {
+      "min": 100,
+      "max": 350
+    },
+    "waterRequirement": "Moderate",
+    "waterRequirementMm": "400–600 mm (mostly via drip/riverbed irrigation)",
+    "durationDays": "75–95 days",
+    "karnatakaZones": "Warm summer tracts, irrigated riverbeds & horticultural pockets across Mysuru, Mandya, Tumakuru, Koppal, Ballari",
+    "description": "Watermelon (Citrullus lanatus) is a fast-growing warm-season summer (Zaid) fruit crop prized for crisp sweetness and quick turnaround on sandy alluvial soils.",
+    "growingConsiderations": [
+      "Needs warm, sunny, dry weather during flowering and fruiting; high humidity and heavy rains lower sweetness and raise disease risk.",
+      "Sandy loam and alluvial soils offer superior drainage and warmer root zones.",
+      "Drip irrigation combined with plastic or organic mulching conserves water and keeps fruits clean.",
+      "Reduce irrigation slightly as fruits near maturity to enhance sugar concentration."
+    ],
+    "dataLabel": "Reference-guided academic demonstration data",
+    "reference": "ICAR-IIHR & TNAU cucurbit cultivation guidelines (Zaid/Summer; 400–600 mm)."
+  }
+]

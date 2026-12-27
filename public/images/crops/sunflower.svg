@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Sunflower botanical illustration">
+  <defs>
+    <linearGradient id="bg-sunflower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcf7e6"/>
+      <stop offset="100%" stop-color="#f0e2b5"/>
+    </linearGradient>
+    <radialGradient id="sun-sunflower" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7d26a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f7d26a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="soil-sunflower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c6244"/>
+      <stop offset="100%" stop-color="#3a2b1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-sunflower)"/>
+  <circle cx="485" cy="120" r="115" fill="url(#sun-sunflower)"/>
+  <circle cx="485" cy="120" r="46" fill="#f7d26a" opacity="0.55"/>
+  <!-- Soft agro-horizon contours -->
+  <path d="M0 325 Q160 275 340 320 T640 300 L640 480 L0 480 Z" fill="#b8a85a" opacity="0.38"/>
+  <path d="M0 360 Q210 315 410 358 T640 338 L640 480 L0 480 Z" fill="#7a8a3e" opacity="0.34"/>
+  <path d="M0 398 Q190 382 360 400 T640 390 L640 480 L0 480 Z" fill="url(#soil-sunflower)" opacity="0.88"/>
+  <!-- Subtle furrow lines -->
+  <path d="M-10 422 Q190 408 380 425 T650 416" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+  <path d="M-10 448 Q190 434 380 451 T650 442" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" fill="none"/>
+  <!-- Subtle botanical ring framing -->
+  <circle cx="320" cy="235" r="158" fill="#ffffff" opacity="0.26"/>
+  <circle cx="320" cy="235" r="158" fill="none" stroke="#7a8a3e" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <!-- Crop Artwork -->
+  
+    <path d="M320 422 Q318 320 320 225" stroke="#4f7e34" stroke-width="14" stroke-linecap="round"/>
+    <path d="M312 340 Q230 295 190 340 Q245 375 314 358 Z" fill="#5e9240" stroke="#395c25" stroke-width="1.6"/>
+    <path d="M328 322 Q410 278 450 324 Q395 358 326 340 Z" fill="#518336" stroke="#395c25" stroke-width="1.6"/>
+    <!-- Sunflower head -->
+    <g transform="translate(320 205)">
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#f6c828" stroke="#b57d0a" stroke-width="1.3" transform="rotate(0)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#e5ab14" stroke="#b57d0a" stroke-width="1.3" transform="rotate(20)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#f6c828" stroke="#b57d0a" stroke-width="1.3" transform="rotate(40)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#e5ab14" stroke="#b57d0a" stroke-width="1.3" transform="rotate(60)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#f6c828" stroke="#b57d0a" stroke-width="1.3" transform="rotate(80)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#e5ab14" stroke="#b57d0a" stroke-width="1.3" transform="rotate(100)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#f6c828" stroke="#b57d0a" stroke-width="1.3" transform="rotate(120)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#e5ab14" stroke="#b57d0a" stroke-width="1.3" transform="rotate(140)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#f6c828" stroke="#b57d0a" stroke-width="1.3" transform="rotate(160)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#e5ab14" stroke="#b57d0a" stroke-width="1.3" transform="rotate(180)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#f6c828" stroke="#b57d0a" stroke-width="1.3" transform="rotate(200)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#e5ab14" stroke="#b57d0a" stroke-width="1.3" transform="rotate(220)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#f6c828" stroke="#b57d0a" stroke-width="1.3" transform="rotate(240)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#e5ab14" stroke="#b57d0a" stroke-width="1.3" transform="rotate(260)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#f6c828" stroke="#b57d0a" stroke-width="1.3" transform="rotate(280)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#e5ab14" stroke="#b57d0a" stroke-width="1.3" transform="rotate(300)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#f6c828" stroke="#b57d0a" stroke-width="1.3" transform="rotate(320)"/>
+      
+        <ellipse cx="0" cy="-90" rx="16" ry="44" fill="#e5ab14" stroke="#b57d0a" stroke-width="1.3" transform="rotate(340)"/>
+      
+      <circle cx="0" cy="0" r="56" fill="#4f331c" stroke="#2f1c0e" stroke-width="2.5"/>
+      <circle cx="0.0" cy="0.0" r="3.4" fill="#78502e"/><circle cx="-4.9" cy="4.5" r="3.4" fill="#382211"/><circle cx="0.8" cy="-9.4" r="3.4" fill="#382211"/><circle cx="7.0" cy="9.1" r="3.4" fill="#78502e"/><circle cx="-13.1" cy="-2.3" r="3.4" fill="#382211"/><circle cx="12.5" cy="-8.0" r="3.4" fill="#382211"/><circle cx="-4.2" cy="15.7" r="3.4" fill="#78502e"/><circle cx="-8.1" cy="-15.6" r="3.4" fill="#382211"/><circle cx="17.6" cy="6.4" r="3.4" fill="#382211"/><circle cx="-18.4" cy="7.6" r="3.4" fill="#78502e"/><circle cx="8.9" cy="-19.0" r="3.4" fill="#382211"/><circle cx="6.6" cy="21.0" r="3.4" fill="#382211"/><circle cx="-19.9" cy="-11.5" r="3.4" fill="#78502e"/><circle cx="23.4" cy="-5.1" r="3.4" fill="#382211"/><circle cx="-14.3" cy="20.3" r="3.4" fill="#382211"/><circle cx="-3.3" cy="-25.5" r="3.4" fill="#78502e"/><circle cx="20.3" cy="17.1" r="3.4" fill="#382211"/><circle cx="-27.4" cy="1.1" r="3.4" fill="#382211"/><circle cx="20.0" cy="-19.9" r="3.4" fill="#78502e"/><circle cx="-1.3" cy="28.9" r="3.4" fill="#382211"/><circle cx="-19.0" cy="-22.8" r="3.4" fill="#382211"/><circle cx="30.2" cy="4.1" r="3.4" fill="#78502e"/><circle cx="-25.6" cy="17.8" r="3.4" fill="#382211"/><circle cx="7.0" cy="-31.1" r="3.4" fill="#382211"/><circle cx="16.2" cy="28.2" r="3.4" fill="#78502e"/><circle cx="-31.6" cy="-10.1" r="3.4" fill="#382211"/><circle cx="30.7" cy="-14.2" r="3.4" fill="#382211"/><circle cx="-13.3" cy="31.8" r="3.4" fill="#78502e"/><circle cx="-11.9" cy="-33.1" r="3.4" fill="#382211"/><circle cx="31.7" cy="16.6" r="3.4" fill="#382211"/><circle cx="-35.2" cy="9.3" r="3.4" fill="#78502e"/><circle cx="20.0" cy="-31.1" r="3.4" fill="#382211"/><circle cx="6.4" cy="37.0" r="3.4" fill="#382211"/><circle cx="-30.2" cy="-23.4" r="3.4" fill="#78502e"/><circle cx="38.6" cy="-3.2" r="3.4" fill="#382211"/><circle cx="-26.7" cy="28.8" r="3.4" fill="#382211"/><circle cx="0.2" cy="-39.8" r="3.4" fill="#78502e"/><circle cx="27.1" cy="29.9" r="3.4" fill="#382211"/><circle cx="-40.8" cy="-3.8" r="3.4" fill="#382211"/><circle cx="33.0" cy="-25.1" r="3.4" fill="#78502e"/><circle cx="-7.5" cy="41.3" r="3.4" fill="#382211"/><circle cx="-22.6" cy="-36.0" r="3.4" fill="#382211"/><circle cx="41.5" cy="11.4" r="3.4" fill="#78502e"/><circle cx="-38.7" cy="19.9" r="3.4" fill="#382211"/><circle cx="15.3" cy="-41.3" r="3.4" fill="#382211"/><circle cx="16.8" cy="41.2" r="3.4" fill="#78502e"/><circle cx="-40.7" cy="-19.3" r="3.4" fill="#382211"/><circle cx="43.5" cy="-13.4" r="3.4" fill="#382211"/>
+    </g>
+  
+</svg>

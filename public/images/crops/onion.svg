@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Onion botanical illustration">
+  <defs>
+    <linearGradient id="bg-onion" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9f4ed"/>
+      <stop offset="100%" stop-color="#ecdcd0"/>
+    </linearGradient>
+    <radialGradient id="sun-onion" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6d491" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f6d491" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="soil-onion" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6f4e37"/>
+      <stop offset="100%" stop-color="#3a2b1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-onion)"/>
+  <circle cx="485" cy="120" r="115" fill="url(#sun-onion)"/>
+  <circle cx="485" cy="120" r="46" fill="#f6d491" opacity="0.55"/>
+  <!-- Soft agro-horizon contours -->
+  <path d="M0 325 Q160 275 340 320 T640 300 L640 480 L0 480 Z" fill="#b28e72" opacity="0.38"/>
+  <path d="M0 360 Q210 315 410 358 T640 338 L640 480 L0 480 Z" fill="#6d8a55" opacity="0.34"/>
+  <path d="M0 398 Q190 382 360 400 T640 390 L640 480 L0 480 Z" fill="url(#soil-onion)" opacity="0.88"/>
+  <!-- Subtle furrow lines -->
+  <path d="M-10 422 Q190 408 380 425 T650 416" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+  <path d="M-10 448 Q190 434 380 451 T650 442" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" fill="none"/>
+  <!-- Subtle botanical ring framing -->
+  <circle cx="320" cy="235" r="158" fill="#ffffff" opacity="0.26"/>
+  <circle cx="320" cy="235" r="158" fill="none" stroke="#6d8a55" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <!-- Crop Artwork -->
+  
+    <!-- Green onion shoots -->
+    <g stroke="#4f873c" stroke-linecap="round" fill="none">
+      <path d="M292 225 Q270 155 245 100" stroke-width="11"/>
+      <path d="M312 225 Q318 145 335 90" stroke-width="12"/>
+      <path d="M332 225 Q362 158 392 112" stroke-width="10"/>
+    </g>
+    <!-- Smaller secondary onion -->
+    <g transform="translate(415 336)">
+      <path d="M0 -72 C24 -36 58 -12 58 26 C58 64 32 82 0 82 C-32 82 -58 64 -58 26 C-58 -12 -24 -36 0 -72 Z" fill="#b4567b" stroke="#6f2d49" stroke-width="2"/>
+      <path d="M-20 80 C-26 24 -12 -20 0 -68 C12 -20 26 24 20 80" stroke="#e4b3c8" stroke-opacity="0.45" stroke-width="2" fill="none"/>
+    </g>
+    <!-- Foreground glossy Indian red onion -->
+    <g transform="translate(298 322)">
+      <path d="M0 -106 C32 -54 84 -18 84 34 C84 82 46 104 0 104 C-46 104 -84 82 -84 34 C-84 -18 -32 -54 0 -106 Z" fill="#9b3d64" stroke="#5d1f3a" stroke-width="2.5"/>
+      <path d="M-42 92 C-58 30 -32 -28 0 -98 C32 -28 58 30 42 92" stroke="#dfaac2" stroke-opacity="0.42" stroke-width="2.4" fill="none"/>
+      <path d="M-18 100 C-22 36 -12 -24 0 -100 C12 -24 22 36 18 100" stroke="#f0cde0" stroke-opacity="0.38" stroke-width="2" fill="none"/>
+      <ellipse cx="-26" cy="4" rx="18" ry="34" fill="#d98fb1" opacity="0.28" transform="rotate(14 -26 4)"/>
+      <!-- Whisker roots -->
+      <path d="M-12 104 L-18 120 M0 104 L0 122 M12 104 L18 120" stroke="#c9b498" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Watermelon botanical illustration">
+  <defs>
+    <linearGradient id="bg-watermelon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef6ee"/>
+      <stop offset="100%" stop-color="#d2e7d4"/>
+    </linearGradient>
+    <radialGradient id="sun-watermelon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5d988" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f5d988" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="soil-watermelon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9b7b56"/>
+      <stop offset="100%" stop-color="#3a2b1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-watermelon)"/>
+  <circle cx="485" cy="120" r="115" fill="url(#sun-watermelon)"/>
+  <circle cx="485" cy="120" r="46" fill="#f5d988" opacity="0.55"/>
+  <!-- Soft agro-horizon contours -->
+  <path d="M0 325 Q160 275 340 320 T640 300 L640 480 L0 480 Z" fill="#6aa16d" opacity="0.38"/>
+  <path d="M0 360 Q210 315 410 358 T640 338 L640 480 L0 480 Z" fill="#3d7443" opacity="0.34"/>
+  <path d="M0 398 Q190 382 360 400 T640 390 L640 480 L0 480 Z" fill="url(#soil-watermelon)" opacity="0.88"/>
+  <!-- Subtle furrow lines -->
+  <path d="M-10 422 Q190 408 380 425 T650 416" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+  <path d="M-10 448 Q190 434 380 451 T650 442" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" fill="none"/>
+  <!-- Subtle botanical ring framing -->
+  <circle cx="320" cy="235" r="158" fill="#ffffff" opacity="0.26"/>
+  <circle cx="320" cy="235" r="158" fill="none" stroke="#3d7443" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <!-- Crop Artwork -->
+  
+    <!-- Whole striped watermelon behind -->
+    <g transform="translate(380 288)">
+      <circle cx="0" cy="0" r="102" fill="#3a7536" stroke="#224c1f" stroke-width="2.5"/>
+      <path d="M-55 -86 Q-30 0 -55 86 M-18 -100 Q0 0 -18 100 M22 -99 Q36 0 22 99 M62 -80 Q68 0 62 80" stroke="#78b863" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.65"/>
+      <path d="M0 -102 Q8 -124 28 -126" stroke="#4d7a31" stroke-width="5" stroke-linecap="round" fill="none"/>
+    </g>
+    <!-- Crisp crimson watermelon slice in foreground -->
+    <g transform="translate(268 334) rotate(-8)">
+      <path d="M-118 0 A118 118 0 0 0 118 0 Z" fill="#2f6a2e" stroke="#1e441d" stroke-width="2.5"/>
+      <path d="M-104 0 A104 104 0 0 0 104 0 Z" fill="#e9f2d8"/>
+      <path d="M-92 0 A92 92 0 0 0 92 0 Z" fill="#e04648"/>
+      <ellipse cx="-24" cy="22" rx="36" ry="12" fill="#f77a7b" opacity="0.35"/>
+      <!-- Black teardrop seeds -->
+      <ellipse cx="-52" cy="24" rx="4.5" ry="7" fill="#2b211e" transform="rotate(-23.400000000000002 -52 24)"/><ellipse cx="-26" cy="42" rx="4.5" ry="7" fill="#2b211e" transform="rotate(-11.700000000000001 -26 42)"/><ellipse cx="0" cy="52" rx="4.5" ry="7" fill="#2b211e" transform="rotate(0 0 52)"/><ellipse cx="28" cy="42" rx="4.5" ry="7" fill="#2b211e" transform="rotate(12.6 28 42)"/><ellipse cx="54" cy="24" rx="4.5" ry="7" fill="#2b211e" transform="rotate(24.3 54 24)"/><ellipse cx="-18" cy="22" rx="4.5" ry="7" fill="#2b211e" transform="rotate(-8.1 -18 22)"/><ellipse cx="18" cy="22" rx="4.5" ry="7" fill="#2b211e" transform="rotate(8.1 18 22)"/>
+    </g>
+  
+</svg>

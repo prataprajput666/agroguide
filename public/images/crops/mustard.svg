@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Mustard botanical illustration">
+  <defs>
+    <linearGradient id="bg-mustard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcf7e6"/>
+      <stop offset="100%" stop-color="#f0e2b5"/>
+    </linearGradient>
+    <radialGradient id="sun-mustard" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7d26a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f7d26a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="soil-mustard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c6244"/>
+      <stop offset="100%" stop-color="#3a2b1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-mustard)"/>
+  <circle cx="485" cy="120" r="115" fill="url(#sun-mustard)"/>
+  <circle cx="485" cy="120" r="46" fill="#f7d26a" opacity="0.55"/>
+  <!-- Soft agro-horizon contours -->
+  <path d="M0 325 Q160 275 340 320 T640 300 L640 480 L0 480 Z" fill="#b8a85a" opacity="0.38"/>
+  <path d="M0 360 Q210 315 410 358 T640 338 L640 480 L0 480 Z" fill="#7a8a3e" opacity="0.34"/>
+  <path d="M0 398 Q190 382 360 400 T640 390 L640 480 L0 480 Z" fill="url(#soil-mustard)" opacity="0.88"/>
+  <!-- Subtle furrow lines -->
+  <path d="M-10 422 Q190 408 380 425 T650 416" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+  <path d="M-10 448 Q190 434 380 451 T650 442" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" fill="none"/>
+  <!-- Subtle botanical ring framing -->
+  <circle cx="320" cy="235" r="158" fill="#ffffff" opacity="0.26"/>
+  <circle cx="320" cy="235" r="158" fill="none" stroke="#7a8a3e" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <!-- Crop Artwork -->
+  
+    <g stroke="#4f7b35" stroke-linecap="round" fill="none">
+      <path d="M250 418 Q260 285 232 145" stroke-width="7"/>
+      <path d="M320 418 Q320 270 320 118" stroke-width="8"/>
+      <path d="M390 418 Q380 285 408 152" stroke-width="7"/>
+    </g>
+    <path d="M255 348 Q182 315 152 355 Q205 362 258 368 Z" fill="#5e8f40"/>
+    <path d="M385 348 Q458 315 488 355 Q435 362 382 368 Z" fill="#517f36"/>
+    <!-- Bright yellow four-petal mustard blossom clusters -->
+    
+      <g transform="translate(232 145) rotate(0)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(210 178) rotate(17)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(254 172) rotate(34)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(230 210) rotate(51)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(320 120) rotate(68)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(296 152) rotate(85)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(344 150) rotate(102)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(320 184) rotate(119)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(298 218) rotate(136)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(342 216) rotate(153)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(408 152) rotate(170)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(386 186) rotate(187)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(430 182) rotate(204)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+      <g transform="translate(408 220) rotate(221)">
+        <circle cx="0" cy="-9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="9" r="7.5" fill="#f7d136" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="-9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="9" cy="0" r="7.5" fill="#eec022" stroke="#b98e12" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="3.6" fill="#9a7212"/>
+      </g>
+    
+  
+</svg>
