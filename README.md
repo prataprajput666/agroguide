@@ -2,7 +2,8 @@
 
 > **"Smart Crop Decisions for a Better Harvest."**
 
-**Live Site (GitHub Pages):** https://prataprajput666.github.io/agroguide/  
+**Live Site (Vercel Production):** https://agroguide-mocha.vercel.app  
+**Live Mirror (GitHub Pages):** https://prataprajput666.github.io/agroguide/  
 **Repository:** https://github.com/prataprajput666/agroguide
 
 AgroGuide is an offline-ready, rule-based agricultural decision-support prototype built with React and Vite. It helps students, researchers, and curious users explore potentially suitable crops for Indian agricultural conditions — with special focus on Karnataka’s diverse agro-climatic zones — using transparent scoring weights, documented crop references, and zero paid APIs or external AI services.
