@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { X, Droplets, CloudRain, Calendar, Layers, MapPin, BookOpen } from 'lucide-react';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function CropDetailModal({ crop, onClose, t }) {
   useEffect(() => {
@@ -22,7 +23,7 @@ export default function CropDetailModal({ crop, onClose, t }) {
     >
       <div className="modal-panel" onClick={(e) => e.stopPropagation()}>
         <div className="modal-hero">
-          <img src={crop.image} alt={crop.name} />
+          <img src={assetUrl(crop.image)} alt={crop.name} />
           <div className="modal-hero-overlay">
             <span
               className="badge badge-green"

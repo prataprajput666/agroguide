@@ -33,6 +33,7 @@ import {
 } from '../utils/recommendation';
 import DisclaimerBanner from '../components/DisclaimerBanner';
 import { getWaterBadgeClass } from '../utils/badges';
+import { assetUrl } from '../utils/assetUrl';
 
 const INITIAL_FORM = {
   soilType: '',
@@ -405,7 +406,7 @@ export default function Recommendation({ crops, onRecordSaved, onSelectCrop, t }
                 {result.recommendations.map((item, idx) => (
                   <article key={item.crop.id} className="card card-hover crop-card">
                     <div className="crop-card-media">
-                      <img src={item.crop.image} alt={item.crop.name} />
+                      <img src={assetUrl(item.crop.image)} alt={item.crop.name} />
                       <span className="crop-card-category">{item.crop.category}</span>
                       <span className="crop-card-rank">Rank #{idx + 1}</span>
                     </div>

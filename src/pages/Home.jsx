@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import DisclaimerBanner from '../components/DisclaimerBanner';
 import { getWaterBadgeClass } from '../utils/badges';
+import { assetUrl } from '../utils/assetUrl';
 
 const POPULAR_IDS = ['ragi', 'jowar', 'tur-dal', 'rice', 'groundnut', 'cotton'];
 
@@ -23,7 +24,7 @@ export default function Home({ crops, onNavigate, onSelectCrop, t }) {
       {/* Hero Banner */}
       <section className="hero" aria-label="AgroGuide Introduction">
         <img
-          src="/images/hero-farm.jpg"
+          src={assetUrl('/images/hero-farm.jpg')}
           alt="Terraced green farmland in Karnataka at sunrise with warm red soil paths"
           className="hero-bg"
         />
@@ -125,7 +126,7 @@ export default function Home({ crops, onNavigate, onSelectCrop, t }) {
           {popularCrops.map((crop) => (
             <article key={crop.id} className="card card-hover crop-card">
               <div className="crop-card-media">
-                <img src={crop.image} alt={crop.name} loading="lazy" />
+                <img src={assetUrl(crop.image)} alt={crop.name} loading="lazy" />
                 <span className="crop-card-category">{crop.category}</span>
               </div>
               <div className="crop-card-body">
@@ -205,7 +206,7 @@ export default function Home({ crops, onNavigate, onSelectCrop, t }) {
             </div>
             <div className="about-image-wrap">
               <img
-                src="/images/about-karnataka.jpg"
+                src={assetUrl('/images/about-karnataka.jpg')}
                 alt="Diverse Indian crops growing in red-loamy Karnataka demonstration plots"
                 loading="lazy"
               />

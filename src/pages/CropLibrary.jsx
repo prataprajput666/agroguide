@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Search, RotateCcw, Droplets, SearchX } from 'lucide-react';
 import { SOIL_TYPES, SEASONS, WATER_LEVELS } from '../utils/recommendation';
 import { getWaterBadgeClass } from '../utils/badges';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function CropLibrary({ crops, onSelectCrop, t }) {
   const [query, setQuery] = useState('');
@@ -160,7 +161,7 @@ export default function CropLibrary({ crops, onSelectCrop, t }) {
           {filteredCrops.map((crop) => (
             <article key={crop.id} className="card card-hover crop-card">
               <div className="crop-card-media">
-                <img src={crop.image} alt={crop.name} loading="lazy" />
+                <img src={assetUrl(crop.image)} alt={crop.name} loading="lazy" />
                 <span className="crop-card-category">{crop.category}</span>
               </div>
               <div className="crop-card-body">
